@@ -1,72 +1,84 @@
 [
   {
-    "title": "Knightica",
-    "id": "9975548b6d404a94b8a9bdb34cad49e9",
-    "namespace": "02d659f31e1c43a78c43fd9fd9edc089",
-    "description": "Recruit units, place them strategically, and find the synergies in this Roguelike AutoBattler!\nKnightica lets you guide a warband through challenges to free the Kingdoms.\nDiscover combinations, weave powerful enchants, face dangerous monsters, and lead your army to victory!",
-    "effectiveDate": "2026-11-12T16:00:00.000Z",
+    "title": "Firestone – Idle Clicker Online RPG",
+    "id": "0623017cf9f341efbe07557f46beb4e8",
+    "namespace": "bda8d2133655435982b9118972792328",
+    "description": "Your heroes never stop fighting. Build an unstoppable team in a fantasy idle RPG with AFK progression and offline rewards. Collect heroes and powerful gear, master formations, defeat epic bosses, and return to bigger rewards and endless incremental growth.",
+    "effectiveDate": "2023-04-25T09:30:00.000Z",
     "offerType": "BASE_GAME",
     "expiryDate": null,
-    "viewableDate": "2026-11-05T16:00:00.000Z",
+    "viewableDate": "2023-02-07T10:00:00.000Z",
     "status": "ACTIVE",
     "isCodeRedemptionOnly": false,
     "keyImages": [
       {
         "type": "OfferImageWide",
-        "url": "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-1nuxm.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1inmf.jpg"
       },
       {
         "type": "OfferImageTall",
-        "url": "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-1xc3d.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1u3la.jpg"
       },
       {
         "type": "Thumbnail",
-        "url": "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-1xc3d.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1u3la.jpg"
       },
       {
         "type": "heroCarouselVideo",
-        "url": "com.epicgames.video.qs://5d169b8a-d732-4b8d-9e60-b27b125dac05?cover=https%3A%2F%2Fcdn1.epicgames.com%2Fspt-assets%2F357100ca5613420e98208c5f14585e9d%2Fknightica-video-1v018.png"
+        "url": "com.epicgames.video.qs://9cf7e4dc-51bf-4c0d-b732-98908d1a17f4?cover=https%3A%2F%2Fcdn1.epicgames.com%2Fspt-assets%2F69576a28f7154fe9a0dce97508da5163%2Ffirestone-online-idle-rpg-video-2opvd.png"
       },
       {
         "type": "featuredMedia",
-        "url": "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-aqy9g.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-i4upw.png"
       },
       {
         "type": "featuredMedia",
-        "url": "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-1ibrb.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-13vp9.png"
       },
       {
         "type": "featuredMedia",
-        "url": "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-11a8u.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1mo5i.png"
       },
       {
         "type": "featuredMedia",
-        "url": "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-v0pin.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-10yvj.png"
       },
       {
         "type": "featuredMedia",
-        "url": "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-14g79.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-suhxf.png"
       },
       {
         "type": "featuredMedia",
-        "url": "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-olgo4.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-vjscu.png"
       },
       {
         "type": "featuredMedia",
-        "url": "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-1osqb.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-12yw9.png"
+      },
+      {
+        "type": "featuredMedia",
+        "url": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-l9uob.png"
+      },
+      {
+        "type": "featuredMedia",
+        "url": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-5u2uh.png"
+      },
+      {
+        "type": "featuredMedia",
+        "url": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-14n7c.png"
       }
     ],
     "seller": {
-      "id": "o-7jby5x5ez3xmyf5qhgur72hlye379e",
-      "name": "Goblinz Studio SAS"
+      "id": "o-eg5kffqlkqfqx99eqtwhnvj2p524dv",
+      "name": "AM Holyday Studios Ltd"
     },
     "productSlug": null,
-    "urlSlug": "72b46f5d95624fd5b7e7d81b7dcaead1",
+    "urlSlug": "1185abfe7c554a1e8c528aba37bf3d0f",
     "url": null,
     "items": [
       {
-        "id": "abf4eb9c26e24912ae58d2036745d5cf",
-        "namespace": "02d659f31e1c43a78c43fd9fd9edc089"
+        "id": "db3f66d2299f4d9389bcecf9a7240cbc",
+        "namespace": "bda8d2133655435982b9118972792328"
       }
     ],
     "customAttributes": [
@@ -84,7 +96,229 @@
       },
       {
         "key": "isManuallySetPCReleaseDate",
+        "value": "false"
+      },
+      {
+        "key": "isBlockchainUsed",
+        "value": "false"
+      }
+    ],
+    "categories": [
+      {
+        "path": "freegames"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "games/edition"
+      },
+      {
+        "path": "games/edition/base"
+      }
+    ],
+    "tags": [
+      {
+        "id": "1216"
+      },
+      {
+        "id": "29088"
+      },
+      {
+        "id": "21121"
+      },
+      {
+        "id": "21122"
+      },
+      {
+        "id": "1188"
+      },
+      {
+        "id": "21124"
+      },
+      {
+        "id": "21894"
+      },
+      {
+        "id": "19847"
+      },
+      {
+        "id": "21130"
+      },
+      {
+        "id": "9547"
+      },
+      {
+        "id": "1264"
+      },
+      {
+        "id": "21136"
+      },
+      {
+        "id": "21138"
+      },
+      {
+        "id": "1299"
+      },
+      {
+        "id": "1367"
+      },
+      {
+        "id": "22775"
+      },
+      {
+        "id": "22776"
+      },
+      {
+        "id": "1370"
+      },
+      {
+        "id": "1117"
+      },
+      {
+        "id": "21149"
+      },
+      {
+        "id": "21119"
+      }
+    ],
+    "catalogNs": {
+      "mappings": [
+        {
+          "pageSlug": "firestone-online-idle-rpg-bfd04b",
+          "pageType": "productHome"
+        }
+      ]
+    },
+    "offerMappings": [
+      {
+        "pageSlug": "firestone-online-idle-rpg-bfd04b",
+        "pageType": "productHome"
+      }
+    ],
+    "price": {
+      "totalPrice": {
+        "discountPrice": 0,
+        "originalPrice": 0,
+        "voucherDiscount": 0,
+        "discount": 0,
+        "currencyCode": "USD",
+        "currencyInfo": {
+          "decimals": 2
+        },
+        "fmtPrice": {
+          "originalPrice": "0",
+          "discountPrice": "0",
+          "intermediatePrice": "0"
+        },
+        "dualPrice": null
+      },
+      "lineOffers": [
+        {
+          "appliedRules": []
+        }
+      ]
+    },
+    "promotions": {
+      "promotionalOffers": [],
+      "upcomingPromotionalOffers": [
+        {
+          "promotionalOffers": [
+            {
+              "startDate": "2026-11-26T16:00:00.000Z",
+              "endDate": "2026-12-03T16:00:00.000Z",
+              "discountSetting": {
+                "discountType": "PERCENTAGE",
+                "discountPercentage": 0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mark of the Deep",
+    "id": "1f9a12b06b4f437790b6913ad136a08c",
+    "namespace": "3d6441ab9d4246208bc97d7babf664b5",
+    "description": "Mark of the Deep is an epic pirate-themed adventure with a strong narrative and a thrilling mix of Metroidvania and Souls-Like elements. Embark on this journey, explore the mysteries of a cursed island and find your missing pirate crew!",
+    "effectiveDate": "2025-01-24T18:28:51.000Z",
+    "offerType": "BASE_GAME",
+    "expiryDate": null,
+    "viewableDate": "2024-10-04T13:51:33.000Z",
+    "status": "ACTIVE",
+    "isCodeRedemptionOnly": false,
+    "keyImages": [
+      {
+        "type": "OfferImageWide",
+        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-w1ygr.png"
+      },
+      {
+        "type": "OfferImageTall",
+        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1lope.png"
+      },
+      {
+        "type": "Thumbnail",
+        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1lope.png"
+      },
+      {
+        "type": "heroCarouselVideo",
+        "url": "com.epicgames.video://2ad52fde-ffab-4e73-b850-1297762ac6ea?cover=https%3A%2F%2Fcdn1.epicgames.com%2Fspt-assets%2F83a240506a884c10ad8fb99694e57a0d%2Fmark-of-the-deep-video-1k6z8.jpg"
+      },
+      {
+        "type": "featuredMedia",
+        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1k2bg.png"
+      },
+      {
+        "type": "featuredMedia",
+        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1aw2l.png"
+      },
+      {
+        "type": "featuredMedia",
+        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1dac0.png"
+      },
+      {
+        "type": "featuredMedia",
+        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-een94.png"
+      },
+      {
+        "type": "featuredMedia",
+        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1522q.png"
+      },
+      {
+        "type": "featuredMedia",
+        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-iq37n.png"
+      }
+    ],
+    "seller": {
+      "id": "o-4eqpjkvk6sweygtlkhzz5ce3pdq3hr",
+      "name": "Light Up Games"
+    },
+    "productSlug": null,
+    "urlSlug": "2fd257a6cd80405a833f9004ff07993a",
+    "url": null,
+    "items": [
+      {
+        "id": "c103019bafa5424c916ed61d0ca8f331",
+        "namespace": "3d6441ab9d4246208bc97d7babf664b5"
+      }
+    ],
+    "customAttributes": [
+      {
+        "key": "autoGeneratedPrice",
+        "value": "false"
+      },
+      {
+        "key": "isManuallySetViewableDate",
         "value": "true"
+      },
+      {
+        "key": "isPromotionalContentUsed",
+        "value": "false"
+      },
+      {
+        "key": "isManuallySetPCReleaseDate",
+        "value": "false"
       },
       {
         "key": "isBlockchainUsed",
@@ -107,19 +341,19 @@
     ],
     "tags": [
       {
+        "id": "1381"
+      },
+      {
         "id": "21894"
       },
       {
         "id": "19847"
       },
       {
+        "id": "1336"
+      },
+      {
         "id": "1370"
-      },
-      {
-        "id": "1386"
-      },
-      {
-        "id": "1115"
       },
       {
         "id": "9547"
@@ -134,29 +368,29 @@
     "catalogNs": {
       "mappings": [
         {
-          "pageSlug": "knightica-3be45c",
+          "pageSlug": "mark-of-the-deep-f7dc08",
           "pageType": "productHome"
         }
       ]
     },
     "offerMappings": [
       {
-        "pageSlug": "knightica-3be45c",
+        "pageSlug": "mark-of-the-deep-f7dc08",
         "pageType": "productHome"
       }
     ],
     "price": {
       "totalPrice": {
         "discountPrice": 0,
-        "originalPrice": 1499,
+        "originalPrice": 1999,
         "voucherDiscount": 0,
-        "discount": 1499,
+        "discount": 1999,
         "currencyCode": "USD",
         "currencyInfo": {
           "decimals": 2
         },
         "fmtPrice": {
-          "originalPrice": "$14.99",
+          "originalPrice": "$19.99",
           "discountPrice": "0",
           "intermediatePrice": "0"
         },
@@ -166,8 +400,8 @@
         {
           "appliedRules": [
             {
-              "id": "bc81bf6a13dc4ff08e3c229ed9489631",
-              "endDate": "2026-11-19T16:00:00.000Z",
+              "id": "98be12560c6f4280b62ccd6b69514a13",
+              "endDate": "2026-11-26T16:00:00.000Z",
               "discountSetting": {
                 "discountType": "PERCENTAGE"
               }
@@ -181,8 +415,8 @@
         {
           "promotionalOffers": [
             {
-              "startDate": "2026-11-12T16:00:00.000Z",
-              "endDate": "2026-11-19T16:00:00.000Z",
+              "startDate": "2026-11-19T16:00:00.000Z",
+              "endDate": "2026-11-26T16:00:00.000Z",
               "discountSetting": {
                 "discountType": "PERCENTAGE",
                 "discountPercentage": 0
