@@ -29,7 +29,7 @@
       },
       {
         "type": "featuredMedia",
-        "url": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-i4upw.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-eeed4.png"
       },
       {
         "type": "featuredMedia",
@@ -220,8 +220,7 @@
       ]
     },
     "promotions": {
-      "promotionalOffers": [],
-      "upcomingPromotionalOffers": [
+      "promotionalOffers": [
         {
           "promotionalOffers": [
             {
@@ -234,73 +233,86 @@
             }
           ]
         }
-      ]
+      ],
+      "upcomingPromotionalOffers": []
     }
   },
   {
-    "title": "Mark of the Deep",
-    "id": "1f9a12b06b4f437790b6913ad136a08c",
-    "namespace": "3d6441ab9d4246208bc97d7babf664b5",
-    "description": "Mark of the Deep is an epic pirate-themed adventure with a strong narrative and a thrilling mix of Metroidvania and Souls-Like elements. Embark on this journey, explore the mysteries of a cursed island and find your missing pirate crew!",
-    "effectiveDate": "2025-01-24T18:28:51.000Z",
+    "title": "Bread and Fred",
+    "id": "f0a333114190492c84a9decd2bb43875",
+    "namespace": "7e95faaa77054b80828dd7d64bbeb4ff",
+    "description": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.",
+    "effectiveDate": "2023-05-23T17:00:00.000Z",
     "offerType": "BASE_GAME",
     "expiryDate": null,
-    "viewableDate": "2024-10-04T13:51:33.000Z",
+    "viewableDate": "2025-05-23T13:00:02.000Z",
     "status": "ACTIVE",
     "isCodeRedemptionOnly": false,
     "keyImages": [
       {
         "type": "OfferImageWide",
-        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-w1ygr.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg"
       },
       {
         "type": "OfferImageTall",
-        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1lope.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-pr4o2.jpg"
       },
       {
         "type": "Thumbnail",
-        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1lope.png"
-      },
-      {
-        "type": "heroCarouselVideo",
-        "url": "com.epicgames.video://2ad52fde-ffab-4e73-b850-1297762ac6ea?cover=https%3A%2F%2Fcdn1.epicgames.com%2Fspt-assets%2F83a240506a884c10ad8fb99694e57a0d%2Fmark-of-the-deep-video-1k6z8.jpg"
+        "url": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-pr4o2.jpg"
       },
       {
         "type": "featuredMedia",
-        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1k2bg.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-2iqd8.jpg"
       },
       {
         "type": "featuredMedia",
-        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1aw2l.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-1ebrw.jpg"
       },
       {
         "type": "featuredMedia",
-        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1dac0.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-afbf0.jpg"
       },
       {
         "type": "featuredMedia",
-        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-een94.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-1nw27.jpg"
       },
       {
         "type": "featuredMedia",
-        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1522q.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-d6d69.jpg"
       },
       {
         "type": "featuredMedia",
-        "url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-iq37n.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-thiq7.jpg"
+      },
+      {
+        "type": "featuredMedia",
+        "url": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-11yjz.jpg"
+      },
+      {
+        "type": "featuredMedia",
+        "url": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-5fyzc.jpg"
+      },
+      {
+        "type": "featuredMedia",
+        "url": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-8arbt.jpg"
+      },
+      {
+        "type": "featuredMedia",
+        "url": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-1kqx5.jpg"
       }
     ],
     "seller": {
-      "id": "o-4eqpjkvk6sweygtlkhzz5ce3pdq3hr",
-      "name": "Light Up Games"
+      "id": "o-bhpk86rgthezed539g3hb5avacecqt",
+      "name": "Atari"
     },
     "productSlug": null,
-    "urlSlug": "2fd257a6cd80405a833f9004ff07993a",
+    "urlSlug": "3435439bd89847608f5299fb297d1466",
     "url": null,
     "items": [
       {
-        "id": "c103019bafa5424c916ed61d0ca8f331",
-        "namespace": "3d6441ab9d4246208bc97d7babf664b5"
+        "id": "afb715f343c14c7e94f21d4e50a1aab7",
+        "namespace": "7e95faaa77054b80828dd7d64bbeb4ff"
       }
     ],
     "customAttributes": [
@@ -318,7 +330,7 @@
       },
       {
         "key": "isManuallySetPCReleaseDate",
-        "value": "false"
+        "value": "true"
       },
       {
         "key": "isBlockchainUsed",
@@ -341,16 +353,19 @@
     ],
     "tags": [
       {
-        "id": "1381"
+        "id": "1264"
       },
       {
-        "id": "21894"
+        "id": "1296"
+      },
+      {
+        "id": "29088"
+      },
+      {
+        "id": "39940"
       },
       {
         "id": "19847"
-      },
-      {
-        "id": "1336"
       },
       {
         "id": "1370"
@@ -362,35 +377,41 @@
         "id": "9549"
       },
       {
+        "id": "1151"
+      },
+      {
+        "id": "1183"
+      },
+      {
         "id": "1263"
       }
     ],
     "catalogNs": {
       "mappings": [
         {
-          "pageSlug": "mark-of-the-deep-f7dc08",
+          "pageSlug": "bread-and-fred-1db362",
           "pageType": "productHome"
         }
       ]
     },
     "offerMappings": [
       {
-        "pageSlug": "mark-of-the-deep-f7dc08",
+        "pageSlug": "bread-and-fred-1db362",
         "pageType": "productHome"
       }
     ],
     "price": {
       "totalPrice": {
         "discountPrice": 0,
-        "originalPrice": 1999,
+        "originalPrice": 1499,
         "voucherDiscount": 0,
-        "discount": 1999,
+        "discount": 1499,
         "currencyCode": "USD",
         "currencyInfo": {
           "decimals": 2
         },
         "fmtPrice": {
-          "originalPrice": "$19.99",
+          "originalPrice": "$14.99",
           "discountPrice": "0",
           "intermediatePrice": "0"
         },
@@ -400,8 +421,8 @@
         {
           "appliedRules": [
             {
-              "id": "98be12560c6f4280b62ccd6b69514a13",
-              "endDate": "2026-11-26T16:00:00.000Z",
+              "id": "013e3944c4054c01894e14e52e4f3b03",
+              "endDate": "2026-12-03T16:00:00.000Z",
               "discountSetting": {
                 "discountType": "PERCENTAGE"
               }
@@ -415,8 +436,8 @@
         {
           "promotionalOffers": [
             {
-              "startDate": "2026-11-19T16:00:00.000Z",
-              "endDate": "2026-11-26T16:00:00.000Z",
+              "startDate": "2026-11-26T16:00:00.000Z",
+              "endDate": "2026-12-03T16:00:00.000Z",
               "discountSetting": {
                 "discountType": "PERCENTAGE",
                 "discountPercentage": 0
@@ -425,7 +446,20 @@
           ]
         }
       ],
-      "upcomingPromotionalOffers": []
+      "upcomingPromotionalOffers": [
+        {
+          "promotionalOffers": [
+            {
+              "startDate": "2026-12-10T16:00:00.000Z",
+              "endDate": "2027-01-07T16:00:00.000Z",
+              "discountSetting": {
+                "discountType": "PERCENTAGE",
+                "discountPercentage": 40
+              }
+            }
+          ]
+        }
+      ]
     }
   }
 ]
