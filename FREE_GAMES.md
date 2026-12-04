@@ -1,20 +1,20 @@
 # Current Free Epic Games
 
-## [Firestone – Idle Clicker Online RPG — $0.00 USD](https://store.epicgames.com/p/1185abfe7c554a1e8c528aba37bf3d0f)
-#### *By AM Holyday Studios Ltd*
+## [Strange Antiquities — $17.99 USD](https://store.epicgames.com/p/e87a7fa33e704dedb97a9927f0750857)
+#### *By Iceberg Interactive*
 
-[![Firestone – Idle Clicker Online RPG](https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1inmf.jpg)](https://store.epicgames.com/p/1185abfe7c554a1e8c528aba37bf3d0f)
+[![Strange Antiquities](https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png)](https://store.epicgames.com/p/e87a7fa33e704dedb97a9927f0750857)
 
-Your heroes never stop fighting. Build an unstoppable team in a fantasy idle RPG with AFK progression and offline rewards. Collect heroes and powerful gear, master formations, defeat epic bosses, and return to bigger rewards and endless incremental growth.
+Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.
 
 ---
 
-## [Bread and Fred — $14.99 USD](https://store.epicgames.com/p/3435439bd89847608f5299fb297d1466)
-#### *By Atari*
+## [Mystery Game 1 - Holiday Sale 2026 — $0.00 USD](https://store.epicgames.com/p/[])
+#### *By Epic Dev Test Account*
 
-[![Bread and Fred](https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg)](https://store.epicgames.com/p/3435439bd89847608f5299fb297d1466)
+[![Mystery Game 1 - Holiday Sale 2026](https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-1200x1600_1200x1600-a148525911534c89b68b79a95df09121)](https://store.epicgames.com/p/[])
 
-Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.
+Mystery Game 1 - Holiday Sale 2026
 
 ---
 
